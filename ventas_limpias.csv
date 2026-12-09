@@ -1,0 +1,5 @@
+id_pedido,fecha,categoria,monto,estado
+101,2026-11-01,Electronica,250.0,completado
+102,2026-11-01,Hogar,85.5,completado
+104,2026-11-02,Ropa,45.0,completado
+106,2026-11-03,Ropa,60.0,completado

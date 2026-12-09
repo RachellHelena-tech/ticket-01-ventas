@@ -1,0 +1,8 @@
+id_pedido,fecha,categoria,monto,estado
+101,2026-11-01, electronica ,$250.00,Completado
+102,2026-11-01,hogar,85.50,completado
+102,2026-11-01,hogar,85.50,completado
+103,2026-11-02,ELECTRONICA,120.00,Cancelado
+104,2026-11-02,Ropa,$45.00, completado 
+105,2026-11-03,Hogar,error,completado
+106,2026-11-03,ropa,60.00,Completado
